@@ -1,0 +1,75 @@
+s = "hello"
+result = " "
+for ch in s:
+  result = ch+result(n)
+print(result)
+
+output:
+       olleh
+
+2.program
+
+def even_or_odd(n):
+  return "Even" if n % 2==0 else "odd"
+print(even_or_odd(5))
+print(even_or_odd(10))
+
+output:
+      odd
+      even
+
+3.program  
+
+nums = [ 10,20,25,30,35,]
+total = 0
+for x in nums:
+  return += x
+  print(total)
+
+output:
+      120
+
+4.program
+
+student = { 'name','vijay','20','course' :'python'}
+
+print(student ['name'])
+print(list(student.keys())
+print(list(student.values())
+for k , v in student.itmes():
+    print(k, "=>" , v)
+
+output:
+      vijay
+      ['name','age','course']
+      ['vijay','20','python']
+      name -> Asha
+      age -> 21 
+      course -> Python
+
+5.program
+
+n = 5
+for i in range(1, n + 1):
+  print("*" * i)
+
+*
+**
+***
+****
+*****
+
+6.program
+
+
+def is_palindrome(s):
+  s = s.lower()
+  return s == "".join(reversed(s))
+  print(is_palindrome("Madam"))
+  print(is_palindrome("Hello"))
+
+  output:
+        True
+        False
+   
+
